@@ -2,7 +2,7 @@
 # Source: Federal Reserve via FRED (DFF)
 # Primary URL: https://fred.stlouisfed.org/series/DFF
 # Canonical: https://calcfi.app/data/interest-rates/federal-funds-rate
-# Retrieved: 2026-12-29T06:58:36.996357Z
+# Retrieved: 2026-12-30T06:09:10.315935Z
 # License: CC-BY-4.0 (attribute to CalcFi + primary source when citing)
 date,value,unit
 1954-07-01,1.13,percent
@@ -26481,3 +26481,6 @@ date,value,unit
 2026-12-23,4.14,percent
 2026-12-24,4.14,percent
 2026-12-25,4.14,percent
+2026-12-26,4.14,percent
+2026-12-27,4.14,percent
+2026-12-28,4.14,percent
